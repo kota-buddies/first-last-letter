@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Word games have moved</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=https://kota-buddies.github.io/word-games/">
+<link rel="canonical" href="https://kota-buddies.github.io/word-games/">
+<script>
+// Old links used #letters, #jumble and so on; each game now has its own page.
+var NEW="https://kota-buddies.github.io/word-games/";
+var MAP={letters:"first-last-letter/",jumble:"jumble/",hidden:"hidden-word/",ladder:"word-ladder/",chain:"word-chain/"};
+location.replace(NEW+(MAP[location.hash.slice(1)]||""));
+</script>
+</head>
+<body style="font-family:sans-serif;background:#ffd84d;padding:2em">
+<p>Word games have moved to <a href="https://kota-buddies.github.io/word-games/">kota-buddies.github.io/word-games</a>.</p>
+</body>
+</html>
